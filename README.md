@@ -1,2 +1,2 @@
 # scrubby
-Aproject for hackathon
+A project for hackathon
